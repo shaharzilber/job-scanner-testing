@@ -1,0 +1,26 @@
+{
+  "name": "job-scanner-testing",
+  "version": "1.0.0",
+  "description": "Integration and E2E tests for Job Scanner",
+  "type": "module",
+  "scripts": {
+    "test:integration": "node --import tsx --test integration/**/*.test.ts",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "test:e2e:debug": "playwright test --debug",
+    "test:all": "npm run test:integration && npm run test:e2e",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "csv-parse": "^5.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0"
+  }
+}
